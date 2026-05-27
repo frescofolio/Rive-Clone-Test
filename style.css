@@ -1,0 +1,10 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #020813; overflow: hidden; font-family: system-ui, sans-serif; }
+/* Usamos sombras CSS sutiles en lugar de Canvas para no ralentizar el bucle de renderizado */
+canvas { display: block; width: 100vw; height: 100vh; filter: drop-shadow(0 0 4px rgba(0, 240, 255, 0.4)); }
+#controles { position: absolute; top: 20px; left: 50%; transform: translateX(-50%); z-index: 10; display: flex; gap: 10px; }
+button { 
+    padding: 10px 20px; background: rgba(2,8,19,0.7); border: 2px solid #00f0ff; 
+    border-radius: 20px; color: #00f0ff; font-weight: bold; cursor: pointer; backdrop-filter: blur(8px); transition: all 0.2s; 
+}
+button:hover { background: #00f0ff; color: #020813; box-shadow: 0 0 15px #00f0ff; transform: translateY(-2px); }
